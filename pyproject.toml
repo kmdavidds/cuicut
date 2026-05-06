@@ -1,0 +1,24 @@
+[project]
+name = "cuicut"
+version = "0.1.0"
+description = "A minimal, fast-to-use desktop video editor"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pyqt6>=6.11.0",
+    "pytest>=9.0.3",
+    "pytest-qt>=4.5.0",
+]
+
+[project.scripts]
+cuicut = "cuicut.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cuicut"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
